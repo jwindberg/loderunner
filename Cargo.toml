@@ -1,0 +1,10 @@
+[package]
+name = "loderunner"
+version = "0.1.0"
+edition = "2024"
+description = "Lode Runner (1983/1984 Classic Mac & Apple II) faithful native Rust recreation"
+
+[dependencies]
+winit = "0.30"
+softbuffer = "0.4"
+cpal = "0.15"

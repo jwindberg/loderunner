@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Lode Runner
+Comment=Lode Runner (1983/1984) recreated in Rust
+Exec=loderunner
+Icon=loderunner
+Categories=Game;ArcadeGame;
+Terminal=false
